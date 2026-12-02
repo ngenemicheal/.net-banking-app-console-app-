@@ -1,6 +1,6 @@
 # Banking Application
 
-This project is a small C# console application that simulates a basic bank account management system. It is still intentionally simple, but it has now been lightly refactored so each file has one clear responsibility. The result stays beginner-friendly while being much easier to read than having every concern inside one large `Program.cs`.
+This project is a small C# console application that simulates a basic bank account management system.
 
 ## What the application does
 
@@ -15,21 +15,6 @@ The application lets a user:
 - view their own transaction history
 - view all accounts
 - save data to `accounts.json` when exiting
-
-## Learning goals this project covers
-
-This project is a solid practice example for:
-
-- console input and output
-- top-level statements in C#
-- classes and objects
-- lists and collections
-- helper methods
-- separating responsibilities into small files
-- reading and writing JSON with `System.Text.Json`
-- simple validation and business rules
-
-It is still not trying to be a real banking system. It is a learning app that shows how code can evolve from "everything in one file" into a cleaner shape without becoming over-engineered.
 
 ## Project structure
 
@@ -55,18 +40,6 @@ The project is now organized like this:
 
 - `banking-application.csproj`
   The project definition file.
-
-## Refactor summary
-
-Originally, the application logic, validation, model, and JSON persistence all lived in a single file. The refactor keeps the behavior the same, but splits the code into small parts:
-
-- the model lives in its own file
-- JSON persistence lives in a storage service
-- console validation lives in a helper class
-- the main menu flow lives in `BankingApp`
-- `Program.cs` stays very small
-
-This is a useful middle ground for learning because it improves readability without introducing architecture that would feel too heavy for a small console app.
 
 ## How the application works
 
@@ -292,46 +265,3 @@ Welcome, Sarah!
 7. Exit Menu
 Please select an option:
 ```
-
-## Design choices
-
-This project is intentionally simple, and the refactor respects that.
-
-What it does:
-
-- separates files by responsibility
-- keeps the console workflow straightforward
-- keeps JSON persistence simple
-- makes the main app flow easier to follow
-
-What it does not do:
-
-- introduce a database
-- add authentication
-- add dependency injection containers
-- introduce Clean Architecture layers
-- try to behave like a production banking system
-
-That balance is a good fit for a beginner or early-intermediate learning project.
-
-## Current limitations
-
-This is still a simple learning application, so it has deliberate limitations:
-
-- users are identified only by account name
-- there is no password or security model
-- all data is stored in a local JSON file
-- data is saved when the user exits through the menu
-- transaction history is stored as plain strings
-- all account balances are visible from the menu
-
-These limitations are acceptable here because the goal is learning core programming concepts, not building a real secure banking product.
-
-## Why this is a good stopping point
-
-This version is a nice place to finish the project because it now shows both:
-
-- how to build a simple console app
-- how to refactor that app into a cleaner structure
-
-So you get practice with both implementation and code organization, without stretching the project into something much larger than it needs to be.
