@@ -1,7 +1,7 @@
 [
   {
     "Name": "Micheal",
-    "Balance": 26000,
+    "Balance": 25500,
     "History": [
       "Deposited $5,000.00",
       "Deposited $4,000.00",
@@ -12,22 +12,31 @@
       "Deposited $20,000.00",
       "Withdrew $1,500.00",
       "Transferred $2,500.00 to Dylan",
+      "Viewed all accounts",
+      "Checked balance: $26,000.00",
+      "Deposited $2,500.00",
+      "Checked balance: $28,500.00",
+      "Withdrew $500.00",
+      "Transferred $1,000.00 to Dylan",
+      "Transferred $1,500.00 to Sarah",
       "Viewed all accounts"
     ]
   },
   {
     "Name": "Dylan",
-    "Balance": 8500,
+    "Balance": 9500,
     "History": [
       "Received $1,000.00 from Micheal",
-      "Received $2,500.00 from Micheal"
+      "Received $2,500.00 from Micheal",
+      "Received $1,000.00 from Micheal"
     ]
   },
   {
     "Name": "Sarah",
-    "Balance": 5000,
+    "Balance": 6500,
     "History": [
-      "Deposited $5,000.00"
+      "Deposited $5,000.00",
+      "Received $1,500.00 from Micheal"
     ]
   }
 ]
