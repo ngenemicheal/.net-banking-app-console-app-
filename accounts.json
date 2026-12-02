@@ -1,0 +1,33 @@
+[
+  {
+    "Name": "Micheal",
+    "Balance": 26000,
+    "History": [
+      "Deposited $5,000.00",
+      "Deposited $4,000.00",
+      "Withdrew $1,500.00",
+      "Transferred $1,000.00 to Dylan",
+      "Viewed all accounts",
+      "Deposited $2,500.00",
+      "Deposited $20,000.00",
+      "Withdrew $1,500.00",
+      "Transferred $2,500.00 to Dylan",
+      "Viewed all accounts"
+    ]
+  },
+  {
+    "Name": "Dylan",
+    "Balance": 8500,
+    "History": [
+      "Received $1,000.00 from Micheal",
+      "Received $2,500.00 from Micheal"
+    ]
+  },
+  {
+    "Name": "Sarah",
+    "Balance": 5000,
+    "History": [
+      "Deposited $5,000.00"
+    ]
+  }
+]
